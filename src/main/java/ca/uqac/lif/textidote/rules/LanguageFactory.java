@@ -37,7 +37,7 @@ import org.languagetool.language.SwissGerman;
  * objects.
  * @author Sylvain Hallé
  */
-public class LanguageFactory 
+public class LanguageFactory
 {
 	/**
 	 * Instantiates a Language object based on a string
@@ -49,7 +49,7 @@ public class LanguageFactory
 	{
 		if (s.compareToIgnoreCase("en") == 0 || s.compareToIgnoreCase("en_US") == 0)
 		{
-			return new AmericanEnglish();
+			return AmericanEnglish.getInstance();
 		}
 		if (s.compareToIgnoreCase("ar") == 0)
 		{
@@ -57,11 +57,11 @@ public class LanguageFactory
 		}
 		if (s.compareToIgnoreCase("en_CA") == 0)
 		{
-			return new CanadianEnglish();
+			return CanadianEnglish.getInstance();
 		}
 		if (s.compareToIgnoreCase("en_UK") == 0)
 		{
-			return new BritishEnglish();
+			return BritishEnglish.getInstance();
 		}
 		if (s.compareToIgnoreCase("pl") == 0)
 		{
@@ -69,15 +69,15 @@ public class LanguageFactory
 		}
 		if (s.compareToIgnoreCase("fr") == 0 || s.compareToIgnoreCase("fr_CA") == 0)
 		{
-			return new French();
+			return French.getInstance();
 		}
 		if (s.compareToIgnoreCase("es") == 0)
 		{
-			return new Spanish();
+			return Spanish.getInstance();
 		}
 		if (s.compareToIgnoreCase("de") == 0 || s.compareToIgnoreCase("de_DE") == 0)
 		{
-			return new GermanyGerman();
+			return GermanyGerman.getInstance();
 		}
 		if (s.compareToIgnoreCase("de_CH") == 0)
 		{
@@ -93,11 +93,11 @@ public class LanguageFactory
 		}
 		if (s.compareToIgnoreCase("pt") == 0)
 		{
-			return new Portuguese();
+			return Portuguese.getInstance();
 		}
 		if (s.compareToIgnoreCase("pt_BR") == 0)
 		{
-			return new BrazilianPortuguese();
+			return BrazilianPortuguese.getInstance();
 		}
 		return null;
 	}
